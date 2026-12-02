@@ -5,12 +5,12 @@
 }:
 
 let
-  version = "9.7.31";
+  version = "9.7.44";
   pname = "archon";
 
   src = fetchurl {
     url = "https://github.com/RPGLogs/Uploaders-archon/releases/download/v${version}/archon-v${version}.AppImage";
-    hash = "sha256-WqQvfxVh6lfS5HXM2HOArsHu1X3z7f2ucgWtK1sAu/U=";
+    hash = "sha256-6p6QGzU/IbGSnwGW6whmzkvZnUQ6G9DqDs60/2nkt+4=";
   };
 
   appimageContents = appimageTools.extract { inherit pname version src; };
